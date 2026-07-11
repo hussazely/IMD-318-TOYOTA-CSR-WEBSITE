@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyota Malaysia CSR - Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TOYOTA MALAYSIA</h1>
+        <p>Moving Forward for Communities & Our Environment</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="environment.html">Environment</a>
+        <a href="community.html">Community & Safety</a>
+        <a href="gallery.html" class="active">Gallery</a>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <h2>CSR Activity Gallery</h2>
+            <p>Take a look at our teams and volunteers in action across Malaysia.</p>
+        </section>
+
+        <section class="main-container">
+            
+            
+            <div class="slideshow-container">
+
+                <div class="mySlides">
+                    <img src="greenshootinitiative.jpg" alt="Toyota Eco Youth">
+                    <div class="caption-text">Students joining the Toyota Eco Youth</div>
+                </div>
+
+                <div class="mySlides">
+                    <img src="floodrelief.jpeg" alt="Volunteers Team of Flood Relief">
+                    <div class="caption-text">Volunteers Team of Flood Relief</div>
+                </div>
+
+                <div class="mySlides">
+                    <img src="umwt.jpeg" alt="Post-Flood Aid by the Crown Prince of Selangor">
+                    <div class="caption-text">Post-Flood Aid by the Crown Prince of Selangor</div>
+                </div>
+
+                <div class="mySlides">
+                    <img src="mangroveplanting.jpg" alt="Mangrove Planting Program">
+                    <div class="caption-text">Mangrove Planting Program</div>
+                </div>
+
+                <div class="button-container">
+                    <button class="slider-btn" onclick="changeSlide(-1)">&larr; Previous</button>
+                    <button class="slider-btn" onclick="changeSlide(1)">Next &rarr;</button>
+                </div>
+
+            </div>
+
+            
+            <div class="video-container">
+                <video controls>
+                    <source src="Toyota Eco Youth.mp4" type="video/mp4">
+                </video>
+                <div class="caption-text">Toyota Eco Youth Environmental Awareness Initiative</div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; Group 2, 2026 | Last Update: July 2026 | Best Viewed: Google Chrome | Best Display: Any with max-width: 600px</p>
+    </footer>
+
+    <script>
+        // Start at the first picture
+        let currentSlideIndex = 1;
+        showSlide(currentSlideIndex);
+
+        // When you click Next or Previous, change the slide number
+        function changeSlide(direction) {
+            showSlide(currentSlideIndex += direction);
+        }
+
+        // This function handles showing the correct picture and hiding the rest
+        function showSlide(number) {
+            let slides = document.getElementsByClassName("mySlides");
+            
+            if (number > slides.length) { currentSlideIndex = 1; }
+            if (number < 1) { currentSlideIndex = slides.length; }
+            
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            
+            slides[currentSlideIndex - 1].style.display = "block";
+        }
+    </script>
+
+</body>
+</html>

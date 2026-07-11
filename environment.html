@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyota Malaysia CSR - Environment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="env-body">
+
+    <header>
+        <h1>TOYOTA MALAYSIA</h1>
+        <p>Moving Forward for Communities & Our Environment</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="environment.html" class="active">Environment</a>
+        <a href="community.html">Community & Safety</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <main>
+            <section class="hero-section env-hero">
+            <h2>Protecting Our Environment</h2>
+            <p>We want to leave a cleaner, greener world for the future. Here is how we are taking action in Malaysia.</p>
+        </section>
+
+        <section class="main-container">
+                <div class="content-box env-box">
+                <h3>Toyota Eco Youth (TEY) Program</h3>
+                <p>Started way back in 2001, the Toyota Eco Youth program is our biggest school project. We team up with the Ministry of Education to help high school students become eco-heroes.</p>
+                <p><strong>What the students do:</strong></p>
+                <ul>
+                    <li>They find real environmental problems in their own neighborhoods (like river pollution or too much plastic waste).</li>
+                    <li>They use creative problem-solving methods taught by Toyota to fix those issues.</li>
+                    <li>Toyota provides funding and rewards to the best school projects every year!</li>
+                </ul>
+            </div>
+
+            <div class="content-box env-box">
+                <h3>Planting Trees for Tomorrow</h3>
+                <p>Trees are like the lungs of our planet. Toyota Malaysia volunteers regularly head out to plant native trees along coastlines and degraded forest areas to protect local wildlife and reduce carbon emissions.</p>
+            </div>
+
+                <div class="content-box env-box">
+                <h3>Register for Toyota Eco Youth & Volunteers</h3>
+                <p>Want to make a difference? Whether you are a school team joining the Eco Youth program or an individual wanting to plant trees, sign up below!</p>
+                
+                <form action="#" method="POST" onsubmit="alert('Thank you for registering! We have received your application and will email your details shortly.'); return false;">
+                    
+                    <label for="reg-type">I want to register as a:</label>
+                    <select id="reg-type" name="registration_type" required>
+                        <option value="eco-youth">School Team (Toyota Eco Youth Competition)</option>
+                        <option value="tree-volunteer">Individual Volunteer (Coastal Tree Planting Events)</option>
+                    </select>
+
+                    <label for="contact-name">Teacher / Volunteer Full Name:</label>
+                    <input type="text" id="contact-name" name="full_name" placeholder="Enter your full name" required>
+
+                    <label for="school-org">School / Organization Name:</label>
+                    <input type="text" id="school-org" name="school_organization" placeholder="e.g., SMK Shah Alam or Personal" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email_address" placeholder="name@example.com" required>
+
+                    <label for="state">Malaysian State / Region:</label>
+                    <select id="state" name="malaysian_state" required>
+                        <option value="selangor">Selangor</option>
+                        <option value="kuala-lumpur">Kuala Lumpur</option>
+                        <option value="pulau-pinang">Pulau Pinang</option>
+                        <option value="sabah">Sabah</option>
+                        <option value="sarawak">Sarawak</option>
+                        <option value="kelantan">Kelantan</option>
+                        <option value="terengganu">Terengganu</option>
+                        <option value="pahang">Pahang</option>
+                        <option value="perak">Perak</option>
+                        <option value="johor">Johor</option>
+                    </select>
+
+                    <button type="submit">Submit Registration</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; Group 2, 2026 | Last Update: July 2026 | Best Viewed: Google Chrome | Best Display: Any with max-width: 600px</p>
+    </footer>
+
+</body>
+</html>
